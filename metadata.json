@@ -1,0 +1,6 @@
+{
+  "name": "Vatsalya Prakash Portfolio",
+  "description": "Interactive 3D structural portfolio and AgTech simulator for Vatsalya Prakash, specializing in the Indian Dark Store and Agricultural Value-Chain Revolution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
